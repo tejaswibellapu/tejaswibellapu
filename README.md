@@ -1,12 +1,13 @@
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=500&color=36BCF7&center=true&vCenter=true&width=800&height=100&lines=Tejaswi+Bellapu" alt="Typing SVG" />
-</p>
-<p align="center">
-  just a cs girl figuring things out, building stuff, breaking stuff, and geeking out over tech ✨
-</p>
-
+<h1 align="left">
+  Hey, I'm
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&weight=700&pause=100&color=36BCF7&vCenter=true&width=550&height=60&lines=Tejaswi+Bellapu;%F0%9F%A6%86" alt="Tejaswi Bellapu 🦆" />
+</h1>
 <br>
+
+<p align="center">
+  CSE'27 &nbsp;•&nbsp; GOKARAJU LAILAVATHI ENGINEERING COLLEGE, HYDERABAD &nbsp;•&nbsp; TECH GEEK
+</p>
 
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&width=400&lines=%3E+Projects" alt="Projects" />
