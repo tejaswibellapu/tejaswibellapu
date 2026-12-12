@@ -1,35 +1,61 @@
-<h2 align="center">Hey, I'm Tejaswi </h2>
-
-<h4 align="center">
-Software Developer passionate about AI, ML
-</h4>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tejaswibellapu&label=Profile%20views&color=0e75b6&style=flat" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=500&color=36BCF7&center=true&vCenter=true&width=800&height=100&lines=Tejaswi+Bellapu" alt="Typing SVG" />
+</p>
+<p align="center">
+  just a cs girl figuring things out, building stuff, breaking stuff, and geeking out over tech ✨
 </p>
 
----
-
-## 📫 Connect With Me
+<br>
 
 <p align="left">
-<a href="https://www.linkedin.com/in/tejaswibellapu/">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-<a href="mailto:tejaswibellapu09@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" />
-</a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&width=400&lines=%3E+Projects" alt="Projects" />
 </p>
 
+<table>
+  <tr>
+    <th>Project</th>
+    <th>Description</th>
+    <th>Repo</th>
+  </tr>
+  <tr>
+    <td><b>AirGuard AI</b></td>
+    <td>Helps users understand air quality in Hyderabad through locality-wise AQI monitoring, pollution hotspot identification, PM2.5 forecasts and health recommendations.</td>
+    <td><a href="https://github.com/tejaswibellapu/airguard-ai">Repo</a></td>
+  </tr>
+  <tr>
+    <td><b>Geomagnetic Storm Risk Prediction</b></td>
+    <td>Helps assess geomagnetic storm risk using NASA and NOAA solar activity data, analysing Earth's geomagnetic disturbances and predicting risk with XGBoost.</td>
+    <td><a href="https://github.com/tejaswibellapu/Geomagnetic-Storm-Risk-Prediction-using-XGBoost">Repo</a></td>
+  </tr>
+  <tr>
+    <td><b>GUIDEX</b></td>
+    <td>Helps visually impaired users identify nearby obstacles and choose a safer direction through real-time audio guidance.</td>
+    <td><a href="https://github.com/tejaswibellapu/GuideX">Repo</a></td>
+  </tr>
+  <tr>
+    <td><b>Plagiarism Analyzer</b></td>
+    <td>Lets students and educators check text and documents for similarities and view a plagiarism score.</td>
+    <td><a href="https://github.com/tejaswibellapu/plagarismAnalyzer">Repo</a></td>
+  </tr>
+  <tr>
+    <td><b>Complaint Registration and PC Management System</b></td>
+    <td>Lets employees raise complaints, request PCs and peripherals, track requests and receive updates on their status.</td>
+    <td>—</td>
+  </tr>
+</table>
 
-##  Tech Stack
+<br>
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,cpp,c,js,react,flask,fastapi" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=36BCF7&width=300&lines=%7E%2Fconnect-with-me" alt="Connect with me" />
 </p>
+
 <p align="left">
-<img src="https://skillicons.dev/icons?i=mysql,pytorch,docker,gcp,git,github,arduino" />
+  <a href="https://www.linkedin.com/in/tejaswibellapu/">
+    <img src="https://img.shields.io/badge/LinkedIn-17172B?style=for-the-badge&logo=linkedin&logoColor=36BCF7" alt="LinkedIn" />
+  </a>
+  <a href="mailto:tejaswibellapu09@gmail.com">
+    <img src="https://img.shields.io/badge/Email-17172B?style=for-the-badge&logo=gmail&logoColor=FF8A8A" alt="Email" />
+  </a>
 </p>
-
-
