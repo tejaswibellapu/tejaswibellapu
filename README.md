@@ -5,9 +5,12 @@
 </h1>
 <br>
 
-<p align="center" style="font-size: 40px;">
+<h3 align="center">
   CSE'27 &nbsp;•&nbsp; GOKARAJU LAILAVATHI ENGINEERING COLLEGE, HYDERABAD &nbsp;•&nbsp; TECH GEEK
-</p>
+</h3>
+<br>
+<br>
+<br>
 
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&width=400&lines=%3E+Projects" alt="Projects" />
