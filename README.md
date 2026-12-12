@@ -5,7 +5,7 @@
 </h1>
 <br>
 
-<p align="center">
+<p align="center" style="font-size: 40px;">
   CSE'27 &nbsp;•&nbsp; GOKARAJU LAILAVATHI ENGINEERING COLLEGE, HYDERABAD &nbsp;•&nbsp; TECH GEEK
 </p>
 
